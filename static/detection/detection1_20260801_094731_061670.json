@@ -1,0 +1,215 @@
+{
+    "image_name": "detection1_20260801_094731_061670.jpg",
+    "source_image_path": "/home/kasm-user/Incremental_abhay/static/detection/detection1_20260801_094731_061670.jpg",
+    "total_objects": 20,
+    "object_counts": {
+        "trousers": 5,
+        "long_sleeve_outwear": 11,
+        "skirt": 1,
+        "long_sleeve_top": 3
+    },
+    "detections": [
+        {
+            "class": "trousers",
+            "confidence": 0.8403,
+            "bounding_box": {
+                "x1": 209,
+                "y1": 172,
+                "x2": 235,
+                "y2": 295
+            }
+        },
+        {
+            "class": "trousers",
+            "confidence": 0.8258,
+            "bounding_box": {
+                "x1": 84,
+                "y1": 194,
+                "x2": 113,
+                "y2": 298
+            }
+        },
+        {
+            "class": "trousers",
+            "confidence": 0.7807,
+            "bounding_box": {
+                "x1": 231,
+                "y1": 169,
+                "x2": 261,
+                "y2": 305
+            }
+        },
+        {
+            "class": "trousers",
+            "confidence": 0.7472,
+            "bounding_box": {
+                "x1": 112,
+                "y1": 195,
+                "x2": 138,
+                "y2": 299
+            }
+        },
+        {
+            "class": "long_sleeve_outwear",
+            "confidence": 0.5544,
+            "bounding_box": {
+                "x1": 370,
+                "y1": 119,
+                "x2": 394,
+                "y2": 207
+            }
+        },
+        {
+            "class": "long_sleeve_outwear",
+            "confidence": 0.4863,
+            "bounding_box": {
+                "x1": 462,
+                "y1": 146,
+                "x2": 490,
+                "y2": 241
+            }
+        },
+        {
+            "class": "long_sleeve_outwear",
+            "confidence": 0.4742,
+            "bounding_box": {
+                "x1": 71,
+                "y1": 128,
+                "x2": 89,
+                "y2": 181
+            }
+        },
+        {
+            "class": "skirt",
+            "confidence": 0.4681,
+            "bounding_box": {
+                "x1": 463,
+                "y1": 206,
+                "x2": 517,
+                "y2": 256
+            }
+        },
+        {
+            "class": "long_sleeve_outwear",
+            "confidence": 0.4672,
+            "bounding_box": {
+                "x1": 187,
+                "y1": 94,
+                "x2": 230,
+                "y2": 199
+            }
+        },
+        {
+            "class": "long_sleeve_outwear",
+            "confidence": 0.4119,
+            "bounding_box": {
+                "x1": 307,
+                "y1": 115,
+                "x2": 330,
+                "y2": 201
+            }
+        },
+        {
+            "class": "long_sleeve_top",
+            "confidence": 0.4107,
+            "bounding_box": {
+                "x1": 71,
+                "y1": 128,
+                "x2": 89,
+                "y2": 181
+            }
+        },
+        {
+            "class": "trousers",
+            "confidence": 0.3996,
+            "bounding_box": {
+                "x1": 319,
+                "y1": 181,
+                "x2": 347,
+                "y2": 290
+            }
+        },
+        {
+            "class": "long_sleeve_top",
+            "confidence": 0.3982,
+            "bounding_box": {
+                "x1": 71,
+                "y1": 117,
+                "x2": 156,
+                "y2": 216
+            }
+        },
+        {
+            "class": "long_sleeve_outwear",
+            "confidence": 0.3742,
+            "bounding_box": {
+                "x1": 373,
+                "y1": 170,
+                "x2": 394,
+                "y2": 207
+            }
+        },
+        {
+            "class": "long_sleeve_top",
+            "confidence": 0.3432,
+            "bounding_box": {
+                "x1": 130,
+                "y1": 124,
+                "x2": 158,
+                "y2": 180
+            }
+        },
+        {
+            "class": "long_sleeve_outwear",
+            "confidence": 0.337,
+            "bounding_box": {
+                "x1": 500,
+                "y1": 147,
+                "x2": 526,
+                "y2": 232
+            }
+        },
+        {
+            "class": "long_sleeve_outwear",
+            "confidence": 0.3203,
+            "bounding_box": {
+                "x1": 190,
+                "y1": 97,
+                "x2": 219,
+                "y2": 158
+            }
+        },
+        {
+            "class": "long_sleeve_outwear",
+            "confidence": 0.3041,
+            "bounding_box": {
+                "x1": 306,
+                "y1": 160,
+                "x2": 322,
+                "y2": 201
+            }
+        },
+        {
+            "class": "long_sleeve_outwear",
+            "confidence": 0.286,
+            "bounding_box": {
+                "x1": 307,
+                "y1": 117,
+                "x2": 322,
+                "y2": 204
+            }
+        },
+        {
+            "class": "long_sleeve_outwear",
+            "confidence": 0.2598,
+            "bounding_box": {
+                "x1": 237,
+                "y1": 94,
+                "x2": 271,
+                "y2": 182
+            }
+        }
+    ],
+    "annotated_image_path": "/home/kasm-user/Incremental_abhay/static/detection/detected_detection1_20260801_094731_061670.jpg",
+    "json_file_path": "/home/kasm-user/Incremental_abhay/static/detection/detection1_20260801_094731_061670.json"
+}
