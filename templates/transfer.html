@@ -65,7 +65,7 @@ async function runModel() {
         }
 
         const result = await response.json();
-        showResult(result);
+        showResult(result, file);
 
     } catch (error) {
         out.innerHTML =
@@ -76,7 +76,8 @@ async function runModel() {
 }
 
 // build a nice view from the response
-function showResult(result) {
+// build a nice view from the response
+function showResult(result, file) {
     const out = document.getElementById("model-output");
 
     if (result.status !== "success") {
@@ -86,23 +87,43 @@ function showResult(result) {
 
     const pred = result.prediction;
 
+    const imageUrl = URL.createObjectURL(file);
+
     let html = "<div class='result-header'>";
     html += "Status: <span class='status-ok'>✅ " + result.status + "</span><br>";
     html += "Method: <b>" + result.method.toUpperCase() + "</b><br>";
     html += "File: <b>" + result.filename + "</b>";
     html += "</div>";
 
-    // show prediction as a small table
+    html += "<div style='margin:20px 0;text-align:center;'>";
+    html += "<p style='font-weight:bold;margin-bottom:10px;color:#555;'>Uploaded Image Preview</p>";
+    html += "<img src='" + imageUrl + "' alt='Uploaded Image' style='max-width:100%;max-height:250px;border-radius:6px;border:1px solid #ddd;box-shadow:0 4px 6px rgba(0,0,0,0.05);'>";
+    html += "</div>";
+
     html += "<table class='pred-table'>";
     html += "<tr><th>Field</th><th>Value</th></tr>";
 
-    // if prediction is an object, loop its keys; else just show it
     if (typeof pred === "object" && pred !== null) {
+
         for (const key in pred) {
-            html += "<tr><td>" + key + "</td><td>" + pred[key] + "</td></tr>";
+
+            const formattedKey =
+                key.charAt(0).toUpperCase() + key.slice(1);
+
+            html +=
+                "<tr><td>" +
+                formattedKey +
+                "</td><td>" +
+                pred[key] +
+                "</td></tr>";
         }
+
     } else {
-        html += "<tr><td>result</td><td>" + pred + "</td></tr>";
+
+        html +=
+            "<tr><td>Result</td><td>" +
+            pred +
+            "</td></tr>";
     }
 
     html += "</table>";
